@@ -1,4 +1,7 @@
 void main(){
 
+int a;
+int b;
+bool res = a > b;
 
 }
